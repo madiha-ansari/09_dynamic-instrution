@@ -1,0 +1,80 @@
+1 📘 Quiz: Dynamic Instructions
+Q1.
+
+What are Dynamic Instructions in AI agents?
+a) Fixed instructions that never change
+b) Instructions that adapt based on context and situation
+c) A way to connect to external databases
+d) A tool for storing user messages
+
+✅ Answer: b) Instructions that adapt based on context and situation
+
+Q2.
+
+Which parameter gives the conversation history and user data?
+a) agent
+b) context
+c) instruction
+d) state
+
+✅ Answer: b) context
+
+Q3.
+
+If you want the agent to behave differently based on the time of day, which approach should you use?
+a) Context-aware instructions
+b) Time-based instructions
+c) Stateful instructions
+d) Async instructions
+
+✅ Answer: b) Time-based instructions
+
+Q4.
+
+In dynamic instructions, what does the agent parameter contain?
+a) User data and preferences
+b) Messages history
+c) The agent’s name, tools, and settings
+d) Conversation metadata only
+
+✅ Answer: c) The agent’s name, tools, and settings
+
+Q5.
+
+Which type of dynamic instructions would you use if you want the agent to remember how many times it has interacted with the user?
+a) Basic dynamic instructions
+b) Context-aware instructions
+c) Stateful instructions
+d) Async instructions
+
+✅ Answer: c) Stateful instructions
+
+Q6.
+
+What does the dynamic instruction function always return?
+a) A dictionary
+b) An integer
+c) A string containing instructions
+d) Nothing
+
+✅ Answer: c) A string containing instructions
+
+Q7.
+
+In the analogy of the Chameleon Teacher, what does the teacher represent?
+a) The student’s messages
+b) The agent adapting behavior
+c) The tools of the agent
+d) The user’s preferences
+
+✅ Answer: b) The agent adapting behavior
+
+Q8.
+
+Which type of dynamic instructions allow real-time data fetching or external API calls?
+a) Basic dynamic
+b) Context-aware
+c) Stateful
+d) Async
+
+✅ Answer: d) Async

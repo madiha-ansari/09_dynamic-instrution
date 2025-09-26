@@ -1,0 +1,84 @@
+Quiz: Dynamic Instructions Code
+Q1.
+
+In Example 1 (Basic Dynamic Instructions), what do the instructions always return?
+a) A fixed greeting regardless of user input
+b) A dynamic message based on the time of day
+c) A message that always includes the agent’s name and asks it to be helpful and friendly
+d) Nothing
+
+✅ Answer: c) A message that always includes the agent’s name and asks it to be helpful and friendly
+
+Q2.
+
+In Example 2 (Context-Aware Instructions), what happens when the message count is 0?
+a) The agent gives a short, efficient answer
+b) The agent introduces itself and welcomes the user
+c) The agent refuses to answer
+d) The agent fetches the current time
+
+✅ Answer: b) The agent introduces itself and welcomes the user
+
+Q3.
+
+In the same Context-Aware Instructions, what kind of behavior does the agent show if the conversation already has more than 3 messages?
+a) Detailed and encouraging
+b) Welcoming
+c) Concise but thorough
+d) Async response
+
+✅ Answer: c) Concise but thorough
+
+Q4.
+
+In Example 3 (Time-Based Instructions), what determines the agent’s behavior?
+a) The number of tools the agent has
+b) The current system time (hour of the day)
+c) The number of interactions with the user
+d) The length of the user’s message
+
+✅ Answer: b) The current system time (hour of the day)
+
+Q5.
+
+In Stateful Instructions (Example 4), what does self.interaction_count track?
+a) The number of words in the user’s input
+b) The number of tools the agent has
+c) The number of interactions with the agent so far
+d) The current system time
+
+✅ Answer: c) The number of interactions with the agent so far
+
+Q6.
+
+According to Stateful Instructions, how does the agent behave on the very first interaction?
+a) Efficient and short
+b) Detailed and encouraging
+c) Welcoming and friendly
+d) Ignores the user
+
+✅ Answer: c) Welcoming and friendly
+
+Q7.
+
+In Example 5 (Exploring Context and Agent), what does the function return?
+a) Only the agent’s name
+b) Only the user’s name
+c) Agent’s name, number of tools, and message count in the conversation
+d) Only the system time
+
+✅ Answer: c) Agent’s name, number of tools, and message count in the conversation
+
+Q8.
+
+What is the final printed message at the end of the script?
+a) “Dynamic Instructions Ended”
+b) “🎉 You've learned Dynamic Instructions! 💡 Try changing the functions and see what happens!”
+c) “Goodbye!”
+d) Nothing is printed
+
+✅ Answer: b) “🎉 You've learned Dynamic Instructions! 💡 Try changing the functions and see what happens!”
+
+
+
+
